@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r 'c:/Users/Dell/OneDrive/Desktop/new laravel/app/Http/Controllers/*' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/app/Http/Controllers/)",
+      "Bash(cp 'c:/Users/Dell/OneDrive/Desktop/new laravel/app/Http/Requests/*.php' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/app/Http/Requests/)",
+      "Bash(cp 'c:/Users/Dell/OneDrive/Desktop/new laravel/app/Models/*.php' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/app/Models/)",
+      "Bash(cp 'c:/Users/Dell/OneDrive/Desktop/new laravel/database/migrations/*.php' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/database/migrations/)",
+      "Bash(cp 'c:/Users/Dell/OneDrive/Desktop/new laravel/database/seeders/*.php' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/database/seeders/)",
+      "Bash(cp -r 'c:/Users/Dell/OneDrive/Desktop/new laravel/resources/views/layouts/*' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/resources/views/layouts/)",
+      "Bash(cp -r 'c:/Users/Dell/OneDrive/Desktop/new laravel/resources/views/portfolio/*' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/resources/views/portfolio/)",
+      "Bash(cp -r 'c:/Users/Dell/OneDrive/Desktop/new laravel/resources/views/auth/*' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/resources/views/auth/)",
+      "Bash(cp -r 'c:/Users/Dell/OneDrive/Desktop/new laravel/resources/views/dashboard/*' c:/Users/Dell/OneDrive/Desktop/portfolio-bougra/resources/views/dashboard/)",
+      "Read(//c/Users/Dell/OneDrive/Desktop/portfolio-bougra/**)",
+      "Bash(php artisan *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://localhost:8000__TRACKED_VAR__)"
+    ]
+  }
+}
